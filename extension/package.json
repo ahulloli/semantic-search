@@ -1,0 +1,46 @@
+{
+  "name": "semantic-search-qa-extension",
+  "version": "1.0.0",
+  "description": "Chrome extension for semantic search and question answering using GPT-4",
+  "scripts": {
+    "package": "node scripts/package-extension.js",
+    "dev-setup": "node scripts/dev-setup.js",
+    "start": "craco start",
+    "build": "INLINE_RUNTIME_CHUNK=false craco build",
+    "test": "craco test",
+    "eject": "react-scripts eject",
+    "build:extension": "npm run build && npx shx cp -r public/* build/"
+  },
+  "dependencies": {
+    "autoprefixer": "^10.4.16",
+    "axios": "^1.6.2",
+    "postcss": "^8.4.31",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-scripts": "5.0.1",
+    "tailwindcss": "^3.3.5"
+  },
+  "devDependencies": {
+    "archiver": "^5.3.1",
+    "@craco/craco": "^7.1.0",
+    "@types/chrome": "^0.0.246",
+    "@types/node": "^24.0.3",
+    "@types/react": "^18.3.23",
+    "@types/react-dom": "^18.3.7",
+    "cross-env": "^7.0.3",
+    "shx": "^0.3.4",
+    "typescript": "^5.3.2"
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  }
+}

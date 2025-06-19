@@ -1,0 +1,44 @@
+{
+  "name": "Semantic Search Q&A",
+  "version": "1.0.0",
+  "description": "Analyze text from websites and answer questions using GPT-4 powered semantic search",
+  "manifest_version": 3,
+  "action": {
+    "default_popup": "index.html",
+    "default_title": "Semantic Search Q&A",
+    "default_icon": {
+      "16": "icon16.svg",
+      "48": "icon48.svg",
+      "128": "icon128.svg"
+    }
+  },
+  "icons": {
+    "16": "icon16.svg",
+    "48": "icon48.svg",
+    "128": "icon128.svg"
+  },
+  "permissions": [
+    "activeTab",
+    "storage",
+    "scripting"
+  ],
+  "host_permissions": [
+    "https://*/*",
+    "http://*/*"
+  ],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["contentScript.js"]
+    }
+  ],
+  "author": "Semantic Search Team",
+  "homepage_url": "https://github.com/yourusername/semantic-search-qa-extension",
+  "short_name": "SemanticQA",
+  "minimum_chrome_version": "88",
+  "offline_enabled": false
+}

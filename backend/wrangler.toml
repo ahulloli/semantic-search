@@ -1,0 +1,11 @@
+name = "semantic-search-api"
+main = "src/index.js"
+compatibility_date = "2023-10-02"
+
+[vars]
+# You'll need to set this in the Cloudflare Dashboard or via wrangler secret
+# OPENAI_API_KEY = "your-api-key"
+
+[[routes]]
+pattern = "*"
+zone_name = "your-worker-domain.com"
