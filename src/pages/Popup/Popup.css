@@ -1,0 +1,296 @@
+/* 
+    ***************************
+      CSS FOR PAGES 1 AND 2
+    ***************************
+*/
+
+body {
+  position: relative;
+  height: min-content;
+  width: 300px;
+  margin: 0;
+  background-color: #FFF;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+
+.header {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  background-color: white;
+  border-bottom: 1px solid #dfdfdf;
+}
+
+.logo {
+  width: 1.5em;
+  height: 1.5em;
+  margin-top: 0.5em;
+  margin-bottom: 0.25em;
+  margin-left: 2em;
+  margin-right: 1em;
+}
+
+.help-button {
+  text-decoration: none;
+  color: #b3b3b3;
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+  font-size: 1.6em;
+  font-weight: 600;
+  margin-right: 1em;
+}
+
+.help-button:hover {
+  color: #939393;
+}
+
+.header-text {
+  font-size: 1em;
+  line-height: 1em;
+}
+
+.button-container {
+  display: flex;
+  flex-direction: row;
+  box-shadow: 0 4px 4px -2px rgba(0, 0, 0, 0.2);
+  color: #b3b3b3;
+}
+
+.button {
+  background-color: white;
+  width: 150px;
+  padding-top: 0.5em;
+  padding-bottom: 0.5em;
+  border: none;
+}
+
+.button-active {
+  font-weight: 600;
+  border-bottom: 2px solid #0ed85b;
+}
+
+.button-inactive:hover {
+  background-color: #fafafa;
+}
+
+
+.popup-content {
+  display: grid;
+  place-items: center;
+  padding-top: 1em;
+  padding-bottom: 1em;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  color: #4d4d4d;
+  font-weight: 600;
+}
+
+.search {
+  background-color: white;
+  margin-top: 2px;
+  padding-left: 1em;
+  padding-right: 1em;
+  padding-top: 0.5em;
+  padding-bottom: 0.5em;
+  width: calc(250px - 1em);
+  border: 1px solid #0ed85b;
+  border-radius: 0.5rem;
+  margin-bottom: 1em;
+  font-size: 13px;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+  'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+  sans-serif;
+}
+
+.search:hover {
+  background-color: #fafafa;
+}
+
+.search:focus {
+  outline: none;
+  box-shadow: 0 0 2px #0ed85b;
+}
+
+.submit {
+  font-weight: 600;
+  color: #FFF;
+  width: 263px;
+  padding-top: 0.5em;
+  padding-bottom: 0.5em;
+  border-radius: 999px;
+  margin-bottom: 0.5em;
+}
+
+.submit-success:hover {
+  background-color: #13c457;
+  border: 2px solid #13c457;
+  cursor: pointer;
+}
+
+.submit-error:hover {
+  background-color: #cc4e38;
+  border: 2px solid #cc4e38;
+
+  cursor: pointer;
+}
+
+.submit-success {
+  background-color: #0ed85b;
+  border: 2px solid #0ed85b;
+}
+
+.submit-error {
+  background-color: #e85137;
+  border: 2px solid #e85137;
+}
+
+hr {
+  height: 0.1px;
+  width: 90%;
+  background-color: #AFAFAF;
+  margin-bottom: 1em;
+}
+
+.confidence {
+  color: #4d4d4d;
+  margin-bottom: -15px;
+  font-weight: 600;
+}
+
+.answer {
+  width: 263px;
+  font-size: 1.2em;
+  margin-bottom: 0;
+}
+
+.textarea {
+  padding-left: 1em;
+  padding-right: 1em;
+  padding-top: 0.5em;
+  padding-bottom: 0.5em;
+  border-radius: 0.5em;
+  margin-bottom: 1em;
+  border: none;
+  resize: none;
+  font-size: 13px;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+  'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+  sans-serif;
+}
+
+.textarea:hover {
+  background-color: #fafafa;
+}
+
+.textarea:focus {
+  outline: none;
+  box-shadow: 0 0 2px #0ed85b;
+}
+
+::placeholder {
+  color: #0ed85b;
+  opacity: 1;
+}
+
+:-ms-input-placeholder {
+  color: #0ed85b;
+}
+
+::-ms-input-placeholder {
+  color: #0ed85b;
+}
+
+
+
+/* 
+    ***************************
+      CSS FOR PAGE 3 (HELP)
+    ***************************
+*/
+
+.header-help {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  top: 0;
+  background-color: white;
+  padding-top: 0.3em;
+  padding-bottom: 0.5em;
+  box-shadow: 0 4px 4px -2px rgba(0, 0, 0, 0.2);
+}
+
+.header-text-help {
+  font-size: 1.5em;
+  padding-left: 1em;
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+.back {
+  font-size: 1.5em;
+  padding-right: 0.9em;
+  margin-top: 5px;
+}
+
+.back-button {
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+.content {
+  padding-top: 1em;
+  padding-bottom: 1em;
+  padding-left: 1.5em;
+  padding-right: 1.5em;
+  height: 250px;
+  overflow-y: scroll;
+}
+
+.subheader {
+  color: #0ed85b;
+  font-size: 1.2em;
+  margin-top: 0;
+}
+
+.explanation {
+  padding-left: 1em;
+}
+
+.link {
+  color: #0ed85b;
+}
+
+.link:hover {
+  color: #0fc153;
+}
+
+
+/* Custom scrollbar */
+/* width */
+::-webkit-scrollbar {
+  width: 10px;
+}
+ 
+/* Handle */
+::-webkit-scrollbar-thumb {
+  background: #d1d1d1;
+  border-radius: 999px;
+}
+
+/* Handle on hover */
+::-webkit-scrollbar-thumb:hover {
+  background: #c1c1c1; 
+}
